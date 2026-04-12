@@ -37,6 +37,8 @@ services:
       - "80:80"
     volumes:
       - ./docker/nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./php-app:/var/www/html:ro
+      - ./certs:/etc/nginx/certs:ro
     depends_on:
       - app
       - php
