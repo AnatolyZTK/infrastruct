@@ -19,9 +19,8 @@ $config = require __DIR__ . '/../src/config/settings.php';
 $em = EntityManagerFactory::create($config);
 
 $demo = [
-    ['alice@chat.local', 'Алиса'],
-    ['bob@chat.local', 'Боб'],
-    ['carol@chat.local', 'Кэрол'],
+    ['katya@chat.local', 'Катя'],
+    ['anatoly@chat.local', 'Анатолий'],
 ];
 
 $hash = password_hash('demo', PASSWORD_DEFAULT);
