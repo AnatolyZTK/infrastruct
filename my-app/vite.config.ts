@@ -77,6 +77,7 @@ export default defineConfig({
 		host: true,
 		port: 3000,
 		watch: { usePolling: process.env.CHOKIDAR_USEPOLLING === 'true' },
+		allowedHosts: ['tiwn.ru', 'www.tiwn.ru', '.tiwn.ru'],
 		proxy: {
 			'/api': { target: 'http://nginx:80', changeOrigin: true }
 		}
